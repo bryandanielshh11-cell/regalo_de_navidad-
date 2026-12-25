@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff0f5;
+    color: #74334f;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(135deg, #833ab4, #c13584, #fd1d1d);
+    color: white;
+    padding: 65px 20px;
+    border-radius: 0 0 35px 35px;
+}
+
+.etiqueta {
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-size: 43px;
+    margin: 20px 0;
+}
+
+.corazon {
+    font-size: 55px;
+    animation: latido 1s infinite;
+}
+
+.subtitulo {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+button {
+    background: #fff;
+    color: #c13584;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+section {
+    padding: 45px 20px;
+}
+
+h2 {
+    color: #c13584;
+    font-size: 27px;
+}
+
+.regalo, .carta {
+    margin: 25px 15px;
+    padding: 30px 20px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #dca5c455;
+}
+
+.icono {
+    font-size: 55px;
+}
+
+.carta {
+    display: none;
+    line-height: 1.9;
+}
+
+.firma {
+    color: #c13584;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+.recuerdo {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 400px;
+    box-shadow: 0 4px 15px #dca5c455;
+}
+
+.recuerdo span {
+    font-size: 35px;
+}
+
+footer {
+    background: #833ab4;
+    color: white;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: white;
+}
+
+.pequeno {
+    font-size: 12px;
+}
+
+.copo {
+    position: fixed;
+    top: -20px;
+    color: white;
+    font-size: 20px;
+    pointer-events: none;
+    animation: caer linear infinite;
+    z-index: 10;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+@keyframes latido {
+    50% {
+        transform: scale(1.2);
+    }
+}
